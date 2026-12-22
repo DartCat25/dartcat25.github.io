@@ -1,0 +1,788 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   version="1.1"
+   width="319.0909"
+   height="122.400028"
+   viewBox="0 0 319.0909 122.400028"
+   id="svg85"
+   sodipodi:docname="fig-2-9.svg"
+   inkscape:version="1.3 (0e150ed6c4, 2023-07-21)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview85"
+     pagecolor="#505050"
+     bordercolor="#ffffff"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="1"
+     inkscape:deskcolor="#505050"
+     inkscape:zoom="2"
+     inkscape:cx="157.75"
+     inkscape:cy="74.25"
+     inkscape:window-width="1920"
+     inkscape:window-height="1027"
+     inkscape:window-x="1912"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="g85" />
+  <defs
+     id="defs18">
+    <clipPath
+       id="clip_1">
+      <path
+         transform="matrix(1,0,0,-1,-39.927274,812.2182)"
+         d="M39.927274 689.8182H359.0182V812.2182H39.927274Z"
+         clip-rule="evenodd"
+         id="path1" />
+    </clipPath>
+    <clipPath
+       id="clip_2">
+      <path
+         transform="matrix(1,0,0,-1,-39.927274,812.2182)"
+         d="M282.66 748.64H286.5V757.52H282.66Z"
+         id="path2" />
+    </clipPath>
+    <clipPath
+       id="clip_3">
+      <path
+         transform="matrix(1,0,0,-1,-39.927274,812.2182)"
+         d="M286.5 752.78H289.38V757.58H286.5Z"
+         id="path3" />
+    </clipPath>
+    <clipPath
+       id="clip_4">
+      <path
+         transform="matrix(1,0,0,-1,-39.927274,812.2182)"
+         d="M254.22 726.2H258.06V735.08H254.22Z"
+         id="path4" />
+    </clipPath>
+    <clipPath
+       id="clip_5">
+      <path
+         transform="matrix(1,0,0,-1,-39.927274,812.2182)"
+         d="M258 730.34H260.88V735.14H258Z"
+         id="path5" />
+    </clipPath>
+    <clipPath
+       id="clip_6">
+      <path
+         transform="matrix(1,0,0,-1,-39.927274,812.2182)"
+         d="M149.88 766.58H153.72V775.46H149.88Z"
+         id="path6" />
+    </clipPath>
+    <clipPath
+       id="clip_7">
+      <path
+         transform="matrix(1,0,0,-1,-39.927274,812.2182)"
+         d="M153.66 770.72H156.54001V775.51998H153.66Z"
+         id="path7" />
+    </clipPath>
+    <clipPath
+       id="clip_8">
+      <path
+         transform="matrix(1,0,0,-1,-39.927274,812.2182)"
+         d="M130.92 739.64H134.76V748.52H130.92Z"
+         id="path8" />
+    </clipPath>
+    <clipPath
+       id="clip_9">
+      <path
+         transform="matrix(1,0,0,-1,-39.927274,812.2182)"
+         d="M83.46 730.7H87.299999V739.58H83.46Z"
+         id="path9" />
+    </clipPath>
+    <clipPath
+       id="clip_10">
+      <path
+         transform="matrix(1,0,0,-1,-39.927274,812.2182)"
+         d="M87.24 734.84H90.119998V739.64H87.24Z"
+         id="path10" />
+    </clipPath>
+    <clipPath
+       id="clip_11">
+      <path
+         transform="matrix(1,0,0,-1,-39.927274,812.2182)"
+         d="M189.72 703.28H193.56V712.46H189.72Z"
+         id="path11" />
+    </clipPath>
+    <clipPath
+       id="clip_12">
+      <path
+         transform="matrix(1,0,0,-1,-39.927274,812.2182)"
+         d="M355.74 702.8H359.58V711.98H355.74Z"
+         id="path12" />
+    </clipPath>
+    <clipPath
+       id="clip_13">
+      <path
+         transform="matrix(1,0,0,-1,-39.927274,812.2182)"
+         d="M178.32 766.58H182.16V775.46H178.32Z"
+         id="path13" />
+    </clipPath>
+    <clipPath
+       id="clip_14">
+      <path
+         transform="matrix(1,0,0,-1,-39.927274,812.2182)"
+         d="M182.1 770.72H184.98001V775.51998H182.1Z"
+         id="path14" />
+    </clipPath>
+    <clipPath
+       id="clip_15">
+      <path
+         transform="matrix(1,0,0,-1,-39.927274,812.2182)"
+         d="M306.42 757.58H310.26V766.46H306.42Z"
+         id="path15" />
+    </clipPath>
+    <clipPath
+       id="clip_16">
+      <path
+         transform="matrix(1,0,0,-1,-39.927274,812.2182)"
+         d="M252.42 482.42H256.74V491.54H252.42Z"
+         id="path16" />
+    </clipPath>
+    <clipPath
+       id="clip_17">
+      <path
+         transform="matrix(1,0,0,-1,-39.927274,812.2182)"
+         d="M107.82 436.58H111.9V447.74H107.82Z"
+         id="path17" />
+    </clipPath>
+    <clipPath
+       id="clip_18">
+      <path
+         transform="matrix(1,0,0,-1,-39.927274,812.2182)"
+         d="M77.04 579.14H81.48V590.42007H77.04Z"
+         id="path18" />
+    </clipPath>
+  </defs>
+  <g
+     clip-path="url(#clip_1)"
+     id="g85">
+    <g
+       clip-path="url(#clip_2)"
+       id="g18"
+       transform="matrix(1.0276345,0,0,1.0276345,-22.270746,7.3215752)">
+      <text
+         xml:space="preserve"
+         transform="translate(-39.927274,812.2182)"
+         font-size="8.0726px"
+         font-family="'Times New Roman', Times, serif"
+         font-style="italic"
+         id="text18"><tspan
+           y="-750.32031"
+           x="282.66"
+           id="tspan18">x</tspan></text>
+    </g>
+    <g
+       clip-path="url(#clip_3)"
+       id="g19"
+       transform="matrix(1.0276345,0,0,1.0276345,-22.270746,7.3215752)">
+      <text
+         xml:space="preserve"
+         transform="translate(-39.927274,812.2182)"
+         font-size="5.3069px"
+         font-family="'Times New Roman', Times, serif"
+         font-style="italic"
+         id="text19"><tspan
+           y="-754.04028"
+           x="286.5"
+           id="tspan19">S</tspan></text>
+    </g>
+    <g
+       clip-path="url(#clip_4)"
+       id="g20"
+       transform="matrix(1.0276345,0,0,1.0276345,-19.48234,-2.7595797)">
+      <text
+         xml:space="preserve"
+         transform="translate(-39.927274,812.2182)"
+         font-size="8.0726px"
+         font-family="'Times New Roman', Times, serif"
+         font-style="italic"
+         id="text20"><tspan
+           y="-727.88031"
+           x="254.22"
+           id="tspan20">x</tspan></text>
+    </g>
+    <g
+       clip-path="url(#clip_5)"
+       id="g21"
+       transform="matrix(1.0276345,0,0,1.0276345,-19.48234,-2.7595797)">
+      <text
+         xml:space="preserve"
+         transform="translate(-39.927274,812.2182)"
+         font-size="5.3069px"
+         font-family="'Times New Roman', Times, serif"
+         font-style="italic"
+         id="text21"><tspan
+           y="-731.60028"
+           x="258"
+           id="tspan21">h</tspan></text>
+    </g>
+    <g
+       clip-path="url(#clip_6)"
+       id="g22"
+       transform="matrix(1.0276345,0,0,1.0276345,-11.078722,4.6411413)">
+      <text
+         xml:space="preserve"
+         transform="translate(-39.927274,812.2182)"
+         font-size="8.0726px"
+         font-family="'Times New Roman', Times, serif"
+         font-style="italic"
+         id="text22"><tspan
+           y="-768.26031"
+           x="149.88"
+           id="tspan22">x</tspan></text>
+    </g>
+    <g
+       clip-path="url(#clip_7)"
+       id="g23"
+       transform="matrix(1.0276345,0,0,1.0276345,-11.078722,4.6411413)">
+      <text
+         xml:space="preserve"
+         transform="translate(-39.927274,812.2182)"
+         font-size="5.3069px"
+         font-family="'Times New Roman', Times, serif"
+         font-style="italic"
+         id="text23"><tspan
+           y="-771.98029"
+           x="153.66"
+           id="tspan23">S</tspan></text>
+    </g>
+    <text
+       xml:space="preserve"
+       font-size="5.45355px"
+       font-family="'Times New Roman', Times, serif"
+       font-style="italic"
+       id="text24"
+       x="-62.336174"
+       y="837.26617"
+       style="stroke-width:1.02763"><tspan
+         y="43.952606"
+         x="98.529739"
+         id="tspan24"
+         style="stroke-width:1.02763"> </tspan></text>
+    <g
+       clip-path="url(#clip_8)"
+       id="g25"
+       transform="matrix(1.0276345,0,0,1.0276345,-18.749216,-3.7073297)">
+      <text
+         xml:space="preserve"
+         transform="translate(-39.927274,812.2182)"
+         font-size="8.0726px"
+         font-family="'Times New Roman', Times, serif"
+         font-style="italic"
+         id="text25"><tspan
+           y="-741.32031"
+           x="130.92"
+           id="tspan25">x</tspan></text>
+    </g>
+    <text
+       xml:space="preserve"
+       font-size="5.45355px"
+       font-family="'Times New Roman', Times, serif"
+       font-style="italic"
+       id="text26"
+       x="-59.779858"
+       y="830.95605"
+       style="stroke-width:1.02763"><tspan
+         y="65.265366"
+         x="78.642525 81.232948"
+         id="tspan26"
+         style="stroke-width:1.02763">c </tspan></text>
+    <g
+       clip-path="url(#clip_9)"
+       id="g27"
+       transform="matrix(1.0276345,0,0,1.0276345,-21.305528,2.6027367)">
+      <text
+         xml:space="preserve"
+         transform="translate(-39.927274,812.2182)"
+         font-size="8.0726px"
+         font-family="'Times New Roman', Times, serif"
+         font-style="italic"
+         id="text27"><tspan
+           y="-732.38031"
+           x="83.459999"
+           id="tspan27">x</tspan></text>
+    </g>
+    <g
+       clip-path="url(#clip_10)"
+       id="g28"
+       transform="matrix(1.0276345,0,0,1.0276345,-21.305528,2.6027367)">
+      <text
+         xml:space="preserve"
+         transform="translate(-39.927274,812.2182)"
+         font-size="5.3069px"
+         font-family="'Times New Roman', Times, serif"
+         font-style="italic"
+         id="text28"><tspan
+           y="-736.10028"
+           x="87.239998"
+           id="tspan28">h</tspan></text>
+    </g>
+    <text
+       xml:space="preserve"
+       font-size="5.45355px"
+       font-family="'Times New Roman', Times, serif"
+       font-style="italic"
+       id="text29"
+       x="-62.336174"
+       y="837.26617"
+       style="stroke-width:1.02763"><tspan
+         y="80.824142"
+         x="30.27425"
+         id="tspan29"
+         style="stroke-width:1.02763"> </tspan></text>
+    <path
+       stroke-width="0.472726"
+       stroke-linecap="round"
+       stroke-linejoin="round"
+       fill="none"
+       stroke="#000000"
+       d="M 18.809153,102.51081 V 20.935878"
+       id="path29" />
+    <path
+       d="m 21.457145,21.201073 -2.651297,-5.055962 -2.589639,5.055962"
+       fill-rule="evenodd"
+       id="path30"
+       style="stroke-width:1.02763" />
+    <path
+       stroke-width="0.472726"
+       stroke-linecap="round"
+       stroke-linejoin="round"
+       fill="none"
+       stroke="#000000"
+       d="M 12.704318,96.776302 H 129.48957"
+       id="path31" />
+    <path
+       d="m 129.29711,99.321849 5.36425,-2.527981 -5.36425,-2.466323"
+       fill-rule="evenodd"
+       id="path32"
+       style="stroke-width:1.02763" />
+    <path
+       stroke-width="0.472726"
+       stroke-linecap="round"
+       stroke-linejoin="round"
+       fill="none"
+       stroke="#000000"
+       d="M 37.060187,79.44999 55.373634,50.655668 M 37.060187,79.44999 104.08537,73.715485 55.373634,50.655668 M 37.060187,79.44999 127.27631,40.708677"
+       id="path33"
+       sodipodi:nodetypes="ccccccc" />
+    <path
+       d="m 55.430742,50.426998 h -0.06166 l -0.06166,0.123317 -0.123316,0.06166 -0.06166,0.06166 0.246632,0.246632 h 3.946117 l 0.123316,-0.06166 0.06166,-0.123316 v -0.06166 l -0.06166,-0.06166 -0.123316,-0.06166 -0.06166,-0.123317"
+       id="path34"
+       style="stroke-width:1.02763" />
+    <path
+       d="m 60.733337,50.426998 h -0.06166 l -0.184975,0.184975 v 0.246632 l 0.06166,0.06166 h 4.131091 l 0.123316,-0.06166 0.06166,-0.123316 v -0.06166 l -0.06166,-0.06166 -0.123316,-0.06166 -0.06166,-0.123317"
+       id="path35"
+       style="stroke-width:1.02763" />
+    <path
+       d="m 66.097589,50.426998 h -0.06166 l -0.184975,0.184975 v 0.246632 l 0.06166,0.06166 h 4.13109 l 0.123316,-0.06166 0.06166,-0.123316 v -0.06166 l -0.06166,-0.06166 -0.123316,-0.06166 -0.06166,-0.123317"
+       id="path36"
+       style="stroke-width:1.02763" />
+    <path
+       d="m 71.461841,50.426998 h -0.123316 l -0.06166,0.123317 -0.06166,0.06166 v 0.246632 l 0.06166,0.06166 h 4.131091 l 0.123316,-0.06166 0.06166,-0.123316 v -0.06166 l -0.06166,-0.06166 -0.123316,-0.06166 -0.06166,-0.123317"
+       id="path37"
+       style="stroke-width:1.02763" />
+    <path
+       d="m 76.826093,50.426998 h -0.123316 l -0.06166,0.123317 -0.06166,0.06166 v 0.246632 l 0.06166,0.06166 h 4.131091 l 0.123316,-0.06166 0.06166,-0.123316 v -0.06166 l -0.06166,-0.06166 -0.123316,-0.06166 -0.06166,-0.123317"
+       id="path38"
+       style="stroke-width:1.02763" />
+    <path
+       d="m 82.190345,50.426998 h -0.123316 l -0.06166,0.123317 -0.06166,0.06166 v 0.246632 l 0.06166,0.06166 h 4.131091 l 0.123316,-0.06166 0.06166,-0.123316 v -0.06166 l -0.06166,-0.06166 -0.123316,-0.06166 -0.06166,-0.123317"
+       id="path39"
+       style="stroke-width:1.02763" />
+    <path
+       d="m 87.554598,50.426998 h -0.123317 l -0.06166,0.123317 -0.06166,0.06166 v 0.246632 l 0.06166,0.06166 h 4.131091 l 0.123316,-0.06166 0.06166,-0.123316 v -0.06166 l -0.06166,-0.06166 -0.123316,-0.06166 -0.06166,-0.123317"
+       id="path40"
+       style="stroke-width:1.02763" />
+    <path
+       d="m 92.918853,50.426998 h -0.12332 l -0.0617,0.123317 -0.0617,0.06166 v 0.246632 l 0.0617,0.06166 h 4.1311 l 0.12331,-0.06166 0.0617,-0.123316 v -0.06166 l -0.0617,-0.06166 -0.12331,-0.06166 -0.0617,-0.123317"
+       id="path41"
+       style="stroke-width:1.02763" />
+    <path
+       d="m 98.283103,50.426998 h -0.12332 l -0.0617,0.123317 -0.0617,0.06166 v 0.246632 l 0.0617,0.06166 h 4.131087 l 0.18497,-0.184974 v -0.06166 l -0.12331,-0.06166 -0.0617,-0.06166 -0.0617,-0.123317"
+       id="path42"
+       style="stroke-width:1.02763" />
+    <path
+       d="m 103.64735,50.426998 h -0.12331 l -0.0617,0.123317 -0.0617,0.06166 v 0.246632 l 0.0617,0.06166 h 0.61658 l 0.12332,-0.06166 0.0617,-0.123316 0.0617,-0.06166 -0.12331,-0.123316 v -0.123317"
+       id="path43"
+       style="stroke-width:1.02763" />
+    <path
+       d="m 104.32559,50.735289 v -0.06166 l -0.24663,-0.246633 -0.0617,0.123317 -0.12331,0.123316 v 3.699484 l 0.0617,0.06166 0.0617,0.06166 0.0617,0.123316 h 0.12332 l 0.0617,-0.123316 0.0617,-0.06166 v -0.06166"
+       id="path44"
+       style="stroke-width:1.02763" />
+    <path
+       d="m 104.32559,55.729592 v -0.123316 l -0.0617,-0.06166 h -0.24663 l -0.12331,0.123316 v 3.761143 l 0.0617,0.06166 0.0617,0.123316 0.0617,0.06166 h 0.12332 l 0.0617,-0.06166 0.0617,-0.123316 v -0.06166"
+       id="path45"
+       style="stroke-width:1.02763" />
+    <path
+       d="m 104.32559,60.847212 v -0.184974 l -0.0617,-0.06166 h -0.24663 l -0.0617,0.06166 -0.0617,0.06166 v 3.761143 l 0.0617,0.123316 0.12332,0.123316 h 0.12332 l 0.12331,-0.123316 v -0.123316"
+       id="path46"
+       style="stroke-width:1.02763" />
+    <path
+       d="M 104.32559,65.903174 V 65.7182 l -0.0617,-0.06166 h -0.24663 l -0.0617,0.06166 -0.0617,0.123316 v 3.761143 l 0.0617,0.06166 0.0617,0.06166 0.0617,0.06166 h 0.12332 l 0.0617,-0.06166 0.0617,-0.06166 v -0.06166"
+       id="path47"
+       style="stroke-width:1.02763" />
+    <path
+       d="M 104.32559,70.959136 V 70.83582 l -0.0617,-0.123316 h -0.24663 l -0.0617,0.123316 -0.0617,0.06166 v 2.836271 l 0.12331,0.123316 0.0617,0.123317 0.18497,-0.184975 h 0.0617"
+       id="path48"
+       style="stroke-width:1.02763" />
+    <text
+       xml:space="preserve"
+       font-size="8.29568px"
+       font-family="'Times New Roman', Times, serif"
+       font-style="italic"
+       id="text48"
+       x="-52.684006"
+       y="837.48065"
+       style="stroke-width:1.02763"><tspan
+         y="25.854643"
+         x="10.638834"
+         id="tspan48"
+         style="stroke-width:1.02763">x</tspan></text>
+    <text
+       xml:space="preserve"
+       font-size="5.45355px"
+       font-family="'Times New Roman', Times, serif"
+       id="text49"
+       x="-52.684006"
+       y="837.48065"
+       style="stroke-width:1.02763"><tspan
+         y="27.211128"
+         x="14.584951"
+         id="tspan49"
+         style="stroke-width:1.02763">2</tspan></text>
+    <g
+       clip-path="url(#clip_11)"
+       id="g50"
+       transform="matrix(1.0276345,0,0,1.0276345,-31.708423,-6.8349401)">
+      <text
+         xml:space="preserve"
+         transform="translate(-39.927274,812.2182)"
+         font-size="8.0726px"
+         font-family="'Times New Roman', Times, serif"
+         font-style="italic"
+         id="text50"><tspan
+           y="-705.26031"
+           x="189.72"
+           id="tspan50">x</tspan></text>
+    </g>
+    <text
+       xml:space="preserve"
+       font-size="5.45355px"
+       font-family="'Times New Roman', Times, serif"
+       id="text51"
+       x="-72.739067"
+       y="827.82843"
+       style="stroke-width:1.02763"><tspan
+         y="104.43517"
+         x="126.10822 129.06786"
+         id="tspan51"
+         style="stroke-width:1.02763">1 </tspan></text>
+    <path
+       stroke-width="0.472726"
+       stroke-linecap="round"
+       stroke-linejoin="round"
+       fill="none"
+       stroke="#000000"
+       d="M 189.424,102.94209 V 21.367164"
+       id="path51" />
+    <path
+       d="m 192.06503,21.632679 -2.6513,-5.055962 -2.58964,5.055962"
+       fill-rule="evenodd"
+       id="path52"
+       style="stroke-width:1.02763" />
+    <path
+       stroke-width="0.472726"
+       stroke-linecap="round"
+       stroke-linejoin="round"
+       fill="none"
+       stroke="#000000"
+       d="M 183.31917,97.208585 H 300.10442"
+       id="path53" />
+    <path
+       d="m 299.90499,99.753455 5.36426,-2.527981 -5.36426,-2.466322"
+       fill-rule="evenodd"
+       id="path54"
+       style="stroke-width:1.02763" />
+    <path
+       stroke-width="0.472726"
+       stroke-linecap="round"
+       stroke-linejoin="round"
+       fill="none"
+       stroke="#000000"
+       d="M 207.67503,79.943173 225.98848,51.148851 M 207.67503,79.943173 274.70021,74.14777 225.98848,51.148851 m -18.31345,28.794322 41.92883,-18.188882"
+       id="path55" />
+    <text
+       xml:space="preserve"
+       font-size="8.29568px"
+       font-family="'Times New Roman', Times, serif"
+       font-style="italic"
+       id="text55"
+       x="-52.684006"
+       y="837.37341"
+       style="stroke-width:1.02763"><tspan
+         y="26.240643"
+         x="181.24672"
+         id="tspan55"
+         style="stroke-width:1.02763">x</tspan></text>
+    <text
+       xml:space="preserve"
+       font-size="5.45355px"
+       font-family="'Times New Roman', Times, serif"
+       id="text56"
+       x="-52.684006"
+       y="837.37341"
+       style="stroke-width:1.02763"><tspan
+         y="27.535473"
+         x="185.19283"
+         id="tspan56"
+         style="stroke-width:1.02763">2</tspan></text>
+    <g
+       clip-path="url(#clip_12)"
+       id="g57" />
+    <path
+       d="m 226.2236,51.228553 v -0.06166 l -0.0617,-0.123316 -0.12332,-0.06166 -0.0616,-0.06166 -0.0617,0.06166 -0.12332,0.06166 -0.0617,0.123316 v 3.637826 l 0.0617,0.123317 0.12332,0.06166 0.0617,0.06166 h 0.0616 l 0.12332,-0.06166 0.0617,-0.06166 v -0.123317"
+       id="path57"
+       style="stroke-width:1.02763" />
+    <path
+       d="m 226.2236,56.222857 v -0.184974 l -0.0617,-0.06166 h -0.24663 l -0.12332,0.06166 -0.0617,0.123316 v 3.761142 l 0.0617,0.06166 0.12332,0.06166 0.0617,0.06166 h 0.0616 l 0.12332,-0.06166 0.0617,-0.06166 v -0.06166"
+       id="path58"
+       style="stroke-width:1.02763" />
+    <path
+       d="m 226.2236,61.278819 v -0.123316 l -0.0617,-0.123316 h -0.24663 l -0.12332,0.123316 -0.0617,0.06166 v 3.761142 l 0.0617,0.06166 0.12332,0.06166 0.0617,0.123316 h 0.0616 l 0.12332,-0.123316 0.0617,-0.06166 v -0.06166"
+       id="path59"
+       style="stroke-width:1.02763" />
+    <path
+       d="m 226.2236,66.334781 v -0.123316 l -0.0617,-0.06166 h -0.24663 l -0.12332,0.06166 -0.0617,0.06166 v 3.761142 l 0.0617,0.06166 0.12332,0.123316 0.0617,0.06166 h 0.0616 l 0.12332,-0.06166 0.0617,-0.123316 v -0.06166"
+       id="path60"
+       style="stroke-width:1.02763" />
+    <path
+       d="m 226.16672,70.773954 v -0.06601 l -0.0617,-0.03301 h -0.24663 l -0.12332,0.03301 -0.0617,0.03301 v 1.287368 l 0.0617,0.03301 0.12332,0.03301 0.0617,0.06602 0.0617,-0.06602 0.12332,-0.03301 h 0.0617"
+       id="path61"
+       style="stroke-width:0.751905" />
+    <path
+       d="m 274.75205,74.357515 v 0 l 0.12459,-0.05903 0.0629,-0.06033 0.0642,-0.121981 -0.12068,-0.125899 10e-4,-0.06164 -3.94262,-0.206877 -0.0617,-0.0013 -0.0641,0.121981 -0.0629,0.06033 -0.1246,0.05903 0.12199,0.06426 0.059,0.124594 0.0603,0.06295"
+       id="path62"
+       style="stroke-width:1.02763" />
+    <path
+       d="m 269.39031,74.182243 0.12328,0.0027 0.0629,-0.06033 0.0642,-0.121982 0.004,-0.18493 -0.059,-0.124596 -0.0617,-0.0013 -3.88228,-0.143928 -0.18493,-0.0039 -0.0629,0.06033 -0.12592,0.120676 -0.001,0.06164 0.12199,0.06426 0.0603,0.06295 0.059,0.124594"
+       id="path63"
+       style="stroke-width:1.02763" />
+    <path
+       d="m 264.09282,73.884988 0.12328,0.0027 0.0629,-0.06033 0.006,-0.246574 -0.1207,-0.125901 -3.88228,-0.143927 -0.12328,-0.0027 -0.1259,0.120675 -0.12459,0.05903 -0.002,0.12329 0.12199,0.06426 0.0603,0.06295 0.0617,0.0013"
+       id="path64"
+       style="stroke-width:1.02763" />
+    <path
+       d="m 258.73108,73.709718 v 0 l 0.1259,-0.120677 0.0642,-0.121982 -0.12067,-0.1259 0.001,-0.06164 -3.881,-0.205571 -0.12328,-0.0027 -0.0641,0.121981 -0.0629,0.06033 -0.12459,0.05903 -0.001,0.06165 0.18102,0.188852 0.0617,0.0013"
+       id="path65"
+       style="stroke-width:1.02763" />
+    <path
+       d="m 253.36934,73.534446 0.0617,0.0013 0.18886,-0.181015 0.004,-0.18493 -0.12068,-0.125901 -0.0617,-0.0013 -3.88228,-0.143926 -0.18493,-0.0039 -0.18886,0.181014 -0.001,0.06165 0.12198,0.06426 0.0603,0.06295 0.059,0.124595"
+       id="path66"
+       style="stroke-width:1.02763" />
+    <path
+       d="m 248.01021,73.235886 0.12329,0.0027 0.12459,-0.05903 0.006,-0.246571 -0.12198,-0.06426 -0.0603,-0.06295 -3.88227,-0.143927 -0.12328,-0.0027 -0.12591,0.120676 -0.12459,0.05903 -0.002,0.123292 0.12198,0.06426 0.0603,0.06295 0.0616,0.0013"
+       id="path67"
+       style="stroke-width:1.02763" />
+    <path
+       d="m 242.64846,73.060614 0.12329,0.0027 0.12459,-0.05903 0.006,-0.246571 -0.12197,-0.06426 -0.0603,-0.06295 -3.881,-0.20557 -0.12326,-0.0027 -0.0643,0.121984 -0.0629,0.06033 -0.12459,0.05903 -0.001,0.06165 0.181,0.18885 0.0617,0.0013"
+       id="path68"
+       style="stroke-width:1.02763" />
+    <path
+       d="m 237.28672,72.88534 0.0617,0.0013 0.18884,-0.181013 0.004,-0.184931 -0.12068,-0.1259 -0.0617,-0.0013 -3.88228,-0.143925 -0.18495,-0.0039 -0.0629,0.06033 -0.12591,0.120676 -10e-4,0.06165 0.12198,0.06426 0.0603,0.06295 0.059,0.124594"
+       id="path69"
+       style="stroke-width:1.02763" />
+    <path
+       d="m 231.92759,72.586781 0.12329,0.0027 0.12459,-0.05903 0.006,-0.246571 -0.12197,-0.06426 -0.0603,-0.06295 -3.88228,-0.143927 -0.1233,-0.0027 -0.0629,0.06033 -0.0629,0.06033 -0.0629,0.06033 -0.002,0.123291 0.12067,0.125901 0.0617,0.0013"
+       id="path70"
+       style="stroke-width:1.02763" />
+    <path
+       d="m 226.56585,72.411509 0.12329,0.0027 0.12459,-0.05903 0.006,-0.246571 -0.12198,-0.06426 -0.0603,-0.06295 -0.5548,-0.01178 -0.0629,0.06033 -0.12459,0.05903 -0.0629,0.06033 0.059,0.124595 0.12198,0.06426 0.0603,0.06295"
+       id="path71"
+       style="stroke-width:1.02763" />
+    <g
+       clip-path="url(#clip_13)"
+       id="g71"
+       transform="matrix(1.0276345,0,0,1.0276345,-15.836258,1.0494649)">
+      <text
+         xml:space="preserve"
+         transform="translate(-39.927274,812.2182)"
+         font-size="8.0726px"
+         font-family="'Times New Roman', Times, serif"
+         font-style="italic"
+         id="text71"><tspan
+           y="-768.26031"
+           x="178.32001"
+           id="tspan71">x</tspan></text>
+    </g>
+    <g
+       clip-path="url(#clip_14)"
+       id="g72"
+       transform="matrix(1.0276345,0,0,1.0276345,-15.836258,1.0494649)">
+      <text
+         xml:space="preserve"
+         transform="translate(-39.927274,812.2182)"
+         font-size="5.3069px"
+         font-family="'Times New Roman', Times, serif"
+         id="text72"><tspan
+           y="-771.98029"
+           x="182.10001"
+           id="tspan72">0</tspan></text>
+    </g>
+    <text
+       xml:space="preserve"
+       font-size="5.45355px"
+       font-family="'Times New Roman', Times, serif"
+       id="text73"
+       x="-109.19279"
+       y="860.41742"
+       style="stroke-width:1.02763"><tspan
+         y="67.103882"
+         x="80.899025"
+         id="tspan73"
+         style="stroke-width:1.02763"> </tspan></text>
+    <g
+       clip-path="url(#clip_15)"
+       id="g74"
+       transform="matrix(1.0276345,0,0,1.0276345,-24.414747,7.0011439)">
+      <text
+         xml:space="preserve"
+         transform="translate(-39.927274,812.2182)"
+         font-size="8.0726px"
+         font-family="'Times New Roman', Times, serif"
+         font-style="italic"
+         id="text74"><tspan
+           y="-759.26031"
+           x="306.42001"
+           id="tspan74">x</tspan></text>
+    </g>
+    <text
+       xml:space="preserve"
+       font-size="5.45355px"
+       font-family="'Times New Roman', Times, serif"
+       font-style="italic"
+       id="text75"
+       x="-65.445389"
+       y="841.66455"
+       style="stroke-width:1.02763"><tspan
+         y="57.538067"
+         x="253.32686"
+         id="tspan75"
+         style="stroke-width:1.02763">c</tspan></text>
+    <text
+       xml:space="preserve"
+       font-size="8.98687px"
+       font-family="'Times New Roman', Times, serif"
+       font-style="italic"
+       id="text76"
+       x="-62.336174"
+       y="837.26617"
+       style="stroke-width:1.02763"><tspan
+         y="113.13297"
+         x="62.459766"
+         id="tspan76"
+         style="stroke-width:1.02763">а</tspan></text>
+    <text
+       xml:space="preserve"
+       font-size="8.98687px"
+       font-family="'Times New Roman', Times, serif"
+       id="text77"
+       x="-62.336174"
+       y="837.26617"
+       style="stroke-width:1.02763"><tspan
+         y="113.13297"
+         x="67.207527"
+         id="tspan77"
+         style="stroke-width:1.02763">)</tspan></text>
+    <text
+       xml:space="preserve"
+       font-size="5.76092px"
+       font-family="'Times New Roman', Times, serif"
+       id="text78"
+       x="-62.336174"
+       y="837.26617"
+       style="stroke-width:1.02763"><tspan
+         y="114.42774"
+         x="70.413651"
+         id="tspan78"
+         style="stroke-width:1.02763"> </tspan></text>
+    <text
+       xml:space="preserve"
+       font-size="8.98687px"
+       font-family="'Times New Roman', Times, serif"
+       font-style="italic"
+       id="text79"
+       x="-62.336174"
+       y="837.26617"
+       style="stroke-width:1.02763"><tspan
+         y="113.13297"
+         x="237.93866"
+         id="tspan79"
+         style="stroke-width:1.02763">б</tspan></text>
+    <text
+       xml:space="preserve"
+       font-size="8.98687px"
+       font-family="'Times New Roman', Times, serif"
+       id="text80"
+       x="-62.336174"
+       y="837.26617"
+       style="stroke-width:1.02763"><tspan
+         y="113.13297"
+         x="242.68642"
+         id="tspan80"
+         style="stroke-width:1.02763">)</tspan></text>
+    <text
+       xml:space="preserve"
+       font-size="5.76092px"
+       font-family="'Times New Roman', Times, serif"
+       id="text81"
+       x="-62.336174"
+       y="837.26617"
+       style="stroke-width:1.02763"><tspan
+         y="114.42774"
+         x="245.89253"
+         id="tspan81"
+         style="stroke-width:1.02763"> </tspan></text>
+    <g
+       clip-path="url(#clip_16)"
+       id="g82" />
+    <g
+       clip-path="url(#clip_17)"
+       id="g83" />
+    <g
+       clip-path="url(#clip_18)"
+       id="g84" />
+    <g
+       clip-path="url(#clip_11)"
+       id="g86"
+       transform="matrix(1.0276345,0,0,1.0276345,139.34946,-7.0494328)">
+      <text
+         xml:space="preserve"
+         transform="translate(-39.927274,812.2182)"
+         font-size="8.0726px"
+         font-family="'Times New Roman', Times, serif"
+         font-style="italic"
+         id="text85"><tspan
+           y="-705.26031"
+           x="189.72"
+           id="tspan85">x</tspan></text>
+    </g>
+    <text
+       xml:space="preserve"
+       font-size="5.45355px"
+       font-family="'Times New Roman', Times, serif"
+       id="text86"
+       x="98.318832"
+       y="827.61395"
+       style="stroke-width:1.02763"><tspan
+         y="104.22067"
+         x="297.16611 300.12573"
+         id="tspan86"
+         style="stroke-width:1.02763">1 </tspan></text>
+  </g>
+</svg>

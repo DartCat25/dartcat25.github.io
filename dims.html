@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Конечномерные задачи оптимизации — Методы оптимизации</title>
+
+<link rel="stylesheet" href="lib/katex.min.css">
+<link rel="stylesheet" href="colors.css">
+<link rel="stylesheet" href="styles.css">
+
+<script defer src="lib/katex.min.js"></script>
+<script defer src="lib/plotly-4.3.1.min.js"></script>
+
+<script defer src="core/dom.js"></script>
+<script defer src="core/util.js"></script>
+<script defer src="core/expr.js"></script>
+<script defer src="core/min1d.js"></script>
+<script defer src="core/load.js"></script>
+<script defer src="core/markdown.js"></script>
+<script defer src="core/plot.js"></script>
+<script defer src="core/panel.js"></script>
+<script defer src="core/settings.js"></script>
+
+<script defer src="data/assignments.js"></script>
+<script defer src="data/assignment-texts.js"></script>
+<script defer src="core/assignment.js"></script>
+<script defer src="tasks.js"></script>
+<script defer src="methods/dims/manifest.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+
+<!-- Каркас страницы статический. Скрипт заполняет только список тем,
+     панель параметров, график и текст метода. -->
+<div class="app">
+
+  <div class="brand raised">
+    <span class="mark" aria-hidden="true"></span>
+    <span class="brand-name">МЕТОДЫ ОПТИМИЗАЦИИ</span>
+  </div>
+
+  <header class="header">
+    <nav class="nav" aria-label="Разделы пособия">
+      <a class="nav-btn raised" href="index.html">главная</a>
+      <a class="nav-btn raised active" href="dims.html">Конечномерные задачи оптимизации</a>
+      <a class="nav-btn raised" href="vario.html">Вариационные задачи оптимизации</a>
+    </nav>
+    <div class="header-fill raised" aria-hidden="true"></div>
+    <div class="settings-wrap">
+      <button class="icon-btn raised" id="settings-btn" type="button"
+              title="Настройки линий уровня" aria-label="Настройки линий уровня"
+              aria-expanded="false">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+             stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="3"/>
+          <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/>
+        </svg>
+      </button>
+      <div class="settings-menu" id="settings-menu" hidden></div>
+    </div>
+    <button class="icon-btn raised" id="reload" type="button" title="Перезагрузить" aria-label="Перезагрузить">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+           stroke-width="2.1" stroke-linecap="square" aria-hidden="true">
+        <path d="M3.5 12a8.5 8.5 0 0 1 14.3-6.2"/>
+        <path d="M20.5 12a8.5 8.5 0 0 1-14.3 6.2"/>
+        <path d="M18.5 2.5v4.2h-4.2"/>
+        <path d="M5.5 21.5v-4.2h4.2"/>
+      </svg>
+    </button>
+  </header>
+
+  <aside class="sidebar">
+    <div class="side-scroll">
+      <div class="side-title raised">Темы</div>
+      <div class="topics" id="topics"></div>
+      <div class="side-fill raised" aria-hidden="true"></div>
+    </div>
+  </aside>
+
+  <main class="content">
+    <div class="content-scroll">
+      <div class="content-inner">
+        <div class="top">
+            <div class="chart recessed">
+            <div class="chart-legend" id="plot-legend"></div>
+            <div id="plot"></div>
+            </div>
+            <div class="params raised" id="params"></div>
+        </div>
+        <section class="doc" id="doc"></section>
+        <section class="assignment" id="assignment" hidden></section>
+      </div>
+    </div>
+  </main>
+</div>
+
+<noscript>
+  <p style="padding:16px">Для работы приложения нужен JavaScript.</p>
+</noscript>
+
+</body>
+</html>

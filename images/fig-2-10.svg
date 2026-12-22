@@ -1,0 +1,350 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   version="1.1"
+   width="150.21819"
+   height="85.41821"
+   viewBox="0 0 150.21819 85.41821"
+   id="svg51"
+   sodipodi:docname="fig-2-10.svg"
+   inkscape:version="1.3 (0e150ed6c4, 2023-07-21)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview51"
+     pagecolor="#505050"
+     bordercolor="#ffffff"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="1"
+     inkscape:deskcolor="#505050"
+     inkscape:zoom="5.0884813"
+     inkscape:cx="46.084477"
+     inkscape:cy="24.467025"
+     inkscape:window-width="1920"
+     inkscape:window-height="1027"
+     inkscape:window-x="1912"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="g51" />
+  <defs
+     id="defs18">
+    <clipPath
+       id="clip_1">
+      <path
+         transform="matrix(1,0,0,-1,-37.963636,596.2182)"
+         d="M37.963636 510.8H188.18183V596.2182H37.963636Z"
+         clip-rule="evenodd"
+         id="path1" />
+    </clipPath>
+    <clipPath
+       id="clip_2">
+      <path
+         transform="matrix(1,0,0,-1,-37.963636,596.2182)"
+         d="M282.66 748.64H286.5V757.52H282.66Z"
+         id="path2" />
+    </clipPath>
+    <clipPath
+       id="clip_3">
+      <path
+         transform="matrix(1,0,0,-1,-37.963636,596.2182)"
+         d="M286.5 752.78H289.38V757.58H286.5Z"
+         id="path3" />
+    </clipPath>
+    <clipPath
+       id="clip_4">
+      <path
+         transform="matrix(1,0,0,-1,-37.963636,596.2182)"
+         d="M254.22 726.2H258.06V735.08H254.22Z"
+         id="path4" />
+    </clipPath>
+    <clipPath
+       id="clip_5">
+      <path
+         transform="matrix(1,0,0,-1,-37.963636,596.2182)"
+         d="M258 730.34H260.88V735.14H258Z"
+         id="path5" />
+    </clipPath>
+    <clipPath
+       id="clip_6">
+      <path
+         transform="matrix(1,0,0,-1,-37.963636,596.2182)"
+         d="M149.88 766.58H153.72V775.46H149.88Z"
+         id="path6" />
+    </clipPath>
+    <clipPath
+       id="clip_7">
+      <path
+         transform="matrix(1,0,0,-1,-37.963636,596.2182)"
+         d="M153.66 770.72H156.54001V775.51998H153.66Z"
+         id="path7" />
+    </clipPath>
+    <clipPath
+       id="clip_8">
+      <path
+         transform="matrix(1,0,0,-1,-37.963636,596.2182)"
+         d="M130.92 739.64H134.76V748.52H130.92Z"
+         id="path8" />
+    </clipPath>
+    <clipPath
+       id="clip_9">
+      <path
+         transform="matrix(1,0,0,-1,-37.963636,596.2182)"
+         d="M83.46 730.7H87.299999V739.58H83.46Z"
+         id="path9" />
+    </clipPath>
+    <clipPath
+       id="clip_10">
+      <path
+         transform="matrix(1,0,0,-1,-37.963636,596.2182)"
+         d="M87.24 734.84H90.119998V739.64H87.24Z"
+         id="path10" />
+    </clipPath>
+    <clipPath
+       id="clip_11">
+      <path
+         transform="matrix(1,0,0,-1,-37.963636,596.2182)"
+         d="M189.72 703.28H193.56V712.46H189.72Z"
+         id="path11" />
+    </clipPath>
+    <clipPath
+       id="clip_12">
+      <path
+         transform="matrix(1,0,0,-1,-37.963636,596.2182)"
+         d="M355.74 702.8H359.58V711.98H355.74Z"
+         id="path12" />
+    </clipPath>
+    <clipPath
+       id="clip_13">
+      <path
+         transform="matrix(1,0,0,-1,-37.963636,596.2182)"
+         d="M178.32 766.58H182.16V775.46H178.32Z"
+         id="path13" />
+    </clipPath>
+    <clipPath
+       id="clip_14">
+      <path
+         transform="matrix(1,0,0,-1,-37.963636,596.2182)"
+         d="M182.1 770.72H184.98001V775.51998H182.1Z"
+         id="path14" />
+    </clipPath>
+    <clipPath
+       id="clip_15">
+      <path
+         transform="matrix(1,0,0,-1,-37.963636,596.2182)"
+         d="M306.42 757.58H310.26V766.46H306.42Z"
+         id="path15" />
+    </clipPath>
+    <clipPath
+       id="clip_16">
+      <path
+         transform="matrix(1,0,0,-1,-37.963636,596.2182)"
+         d="M252.42 482.42H256.74V491.54H252.42Z"
+         id="path16" />
+    </clipPath>
+    <clipPath
+       id="clip_17">
+      <path
+         transform="matrix(1,0,0,-1,-37.963636,596.2182)"
+         d="M107.82 436.58H111.9V447.74H107.82Z"
+         id="path17" />
+    </clipPath>
+    <clipPath
+       id="clip_18">
+      <path
+         transform="matrix(1,0,0,-1,-37.963636,596.2182)"
+         d="M77.04 579.14H81.48V590.42007H77.04Z"
+         id="path18" />
+    </clipPath>
+  </defs>
+  <g
+     clip-path="url(#clip_1)"
+     id="g51">
+    <g
+       clip-path="url(#clip_2)"
+       id="g18" />
+    <g
+       clip-path="url(#clip_3)"
+       id="g19" />
+    <g
+       clip-path="url(#clip_4)"
+       id="g20" />
+    <g
+       clip-path="url(#clip_5)"
+       id="g21" />
+    <g
+       clip-path="url(#clip_6)"
+       id="g22" />
+    <g
+       clip-path="url(#clip_7)"
+       id="g23" />
+    <g
+       clip-path="url(#clip_8)"
+       id="g24" />
+    <g
+       clip-path="url(#clip_9)"
+       id="g25" />
+    <g
+       clip-path="url(#clip_10)"
+       id="g26" />
+    <g
+       clip-path="url(#clip_11)"
+       id="g27" />
+    <g
+       clip-path="url(#clip_12)"
+       id="g28" />
+    <g
+       clip-path="url(#clip_13)"
+       id="g29" />
+    <g
+       clip-path="url(#clip_14)"
+       id="g30" />
+    <g
+       clip-path="url(#clip_15)"
+       id="g31" />
+    <g
+       clip-path="url(#clip_16)"
+       id="g32" />
+    <g
+       clip-path="url(#clip_17)"
+       id="g33" />
+    <path
+       transform="matrix(1,0,0,-1,-37.963636,596.2182)"
+       stroke-width=".284"
+       stroke-linecap="round"
+       stroke-linejoin="round"
+       fill="none"
+       stroke="#000000"
+       d="M82.98 570.32 100.02 527.6M82.98 570.32 134.16 547.52 100.02 527.6M117.12 556.1 94.38 541.82M122.64 557.78 134.16 553.22"
+       id="path33" />
+    <path
+       transform="matrix(1,0,0,-1,-37.963636,596.2182)"
+       d="M123.36 559.28 119.94 558.92 122.22 556.34"
+       fill-rule="evenodd"
+       id="path34" />
+    <path
+       transform="matrix(1,0,0,-1,-37.963636,596.2182)"
+       stroke-width=".284"
+       stroke-linecap="round"
+       stroke-linejoin="round"
+       fill="none"
+       stroke="#000000"
+       d="M84.12 547.7 88.68 536.18"
+       id="path35" />
+    <path
+       transform="matrix(1,0,0,-1,-37.963636,596.2182)"
+       d="M85.62 548.18 82.98 550.4 82.68 546.98"
+       fill-rule="evenodd"
+       id="path36" />
+    <path
+       transform="matrix(1,0,0,-1,-37.963636,596.2182)"
+       stroke-width=".284"
+       stroke-linecap="round"
+       stroke-linejoin="round"
+       fill="none"
+       stroke="#000000"
+       d="M57.36 521.96H171.18"
+       id="path37" />
+    <path
+       transform="matrix(1,0,0,-1,-37.963636,596.2182)"
+       d="M171 520.34 174 521.96 171 523.46"
+       fill-rule="evenodd"
+       id="path38" />
+    <path
+       transform="matrix(1,0,0,-1,-37.963636,596.2182)"
+       stroke-width=".284"
+       stroke-linecap="round"
+       stroke-linejoin="round"
+       fill="none"
+       stroke="#000000"
+       d="M60.24 519.08V590.18"
+       id="path39" />
+    <path
+       transform="matrix(1,0,0,-1,-37.963636,596.2182)"
+       d="M61.86 590 60.24 593.06 58.68 590"
+       fill-rule="evenodd"
+       id="path40" />
+    <text
+       xml:space="preserve"
+       font-size="10.0456px"
+       font-family="'Times New Roman', Times, serif"
+       font-style="italic"
+       id="text44"
+       x="-29.906221"
+       y="597.39734"><tspan
+         y="11.776912"
+         x="13.893777"
+         id="tspan44">х</tspan></text>
+    <text
+       xml:space="preserve"
+       font-size="6.4805px"
+       font-family="'Times New Roman', Times, serif"
+       id="text45"
+       x="-29.906221"
+       y="597.39734"><tspan
+         y="13.276912"
+         x="18.33378 21.57403"
+         id="tspan45">2 </tspan></text>
+    <g
+       clip-path="url(#clip_18)"
+       id="g46"
+       transform="translate(0.04913057,9.8752451)">
+      <text
+         xml:space="preserve"
+         transform="translate(-37.963636,596.2182)"
+         font-size="10.0456px"
+         font-family="'Times New Roman', Times, serif"
+         font-style="italic"
+         id="text46"><tspan
+           y="-581.42029"
+           x="77.040001"
+           id="tspan46">х</tspan></text>
+    </g>
+    <text
+       xml:space="preserve"
+       font-size="6.4805px"
+       font-family="'Times New Roman', Times, serif"
+       id="text48"
+       x="-37.914505"
+       y="606.09344"><tspan
+         y="20.173157"
+         x="43.565498"
+         id="tspan47">1</tspan><tspan
+         y="26.173462"
+         x="46.805748"
+         id="tspan48"> </tspan></text>
+    <text
+       xml:space="preserve"
+       transform="matrix(1 0 -0 1 -37.963636 596.2182)"
+       font-size="10.0456"
+       font-family="'Times New Roman', Times, serif"
+       font-style="italic"
+       id="text49"><tspan
+         y="-520.8203"
+         x="160.44 162.96045"
+         id="tspan49">  </tspan></text>
+    <text
+       xml:space="preserve"
+       font-size="10.0456px"
+       font-family="'Times New Roman', Times, serif"
+       font-style="italic"
+       id="text50"
+       x="-39.093639"
+       y="600.78735"><tspan
+         y="79.967033"
+         x="126.38624"
+         id="tspan50">х</tspan></text>
+    <text
+       xml:space="preserve"
+       font-size="6.4805px"
+       font-family="'Times New Roman', Times, serif"
+       id="text51"
+       x="-39.093639"
+       y="600.78735"><tspan
+         y="81.467033"
+         x="130.82635 134.0666"
+         id="tspan51">1 </tspan></text>
+  </g>
+</svg>
